@@ -1,0 +1,10 @@
+###
+GET http://localhost:3000/api/chats
+
+###
+POST http://localhost:3000/api/chats/create
+Content-Type: application/json
+
+{
+  "message": ""
+}

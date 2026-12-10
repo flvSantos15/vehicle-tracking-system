@@ -1,6 +1,6 @@
 # Full Cycle Immersion 14 Delivery Simulator
 
-A delivery-route planning and tracking project built during Full Cycle Immersion 20. The web app lets users look up an origin and destination, preview the route on Google Maps, and save it through the NestJS API. It also includes a driver view for selecting a route and an admin map designed to track simulated vehicle positions.
+A delivery-route planning and tracking project built during Full Cycle Immersion 14. The web app lets users look up an origin and destination, preview the route on Google Maps, and save it through the NestJS API. It also includes a driver view for selecting a route and an admin map designed to track simulated vehicle positions.
 
 The repository also contains a Go simulator that processes route events through Apache Kafka and calculates freight based on route distance.
 
